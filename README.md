@@ -136,3 +136,9 @@ After installation:
 * [OpenIntelWireless](https://github.com/OpenIntelWireless) for Intel Wi-Fi and Bluetooth support
 * [Dortania](https://dortania.github.io/OpenCore-Install-Guide/) for documentation
 * [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)
+
+---
+
+<p align="center">
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20ConradZn-9E3CE8?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" /></a>
+</p>
